@@ -42,12 +42,20 @@ This sample demonstrates how to bind data to the Syncfusion [Blazor TreeGrid](ht
 
 1. Open the repository folder in Visual Studio Code.
 2. Open the integrated terminal.
-3. Navigate to the repository root containing the solution file.
+3. Navigate to the directory containing `.csproj` file.
+4. Restore the NuGet packages by running the following command:
+   ```bash
+   dotnet restore
+   ```
+5. Build the application by running the following command:
+   ```bash
+   dotnet build
+   ```
+6. Run the application by executing the following command:
+   ```bash
+   dotnet run
+   ```
 
-```bash
-dotnet restore
-dotnet run
-```
 ## Support and Feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
